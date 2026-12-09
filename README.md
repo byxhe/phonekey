@@ -1,14 +1,25 @@
 # PhoneKey (Tokdak / 톡닥)
 
-Turn a spare smartphone into a real **Bluetooth keyboard, trackpad and mouse with Korean (Hangul) typing**. Nothing is installed on the receiving device (Galaxy phones, Windows, Mac). The app's name is Tokdak; the code and repository are called PhoneKey.
+Turn a spare smartphone into a **real Bluetooth keyboard with Korean (Hangul) typing** — no receiver app, no dongle, no driver.
 
-How it works: the sending phone shows up as an ordinary Bluetooth HID keyboard and mouse, and PhoneKey's on-screen keyboard sends keys the way a physical keyboard does. Hangul syllables are composed by the receiving device's own Korean input method, exactly as when a physical Bluetooth keyboard is connected.
+## Why PhoneKey
+
+Most "phone as keyboard" apps need a companion app or server running on the computer you type into. PhoneKey doesn't. The phone pairs as a **standard Bluetooth HID keyboard**, the same way a physical Bluetooth keyboard does, so:
+
+- **Nothing to install on the receiving device.** Pair it once in the receiver's Bluetooth settings and type — Galaxy phones and tablets, Windows PCs and Macs all see it as an ordinary keyboard.
+- **Works with devices that accept a Bluetooth keyboard**, including ones you can't or don't want to install software on (the iPhone build uses Bluetooth LE HID; see its note below).
+- **Hangul is composed by the receiver's own Korean input method**, exactly as with a hardware keyboard, so Korean typing behaves natively. PhoneKey sends key presses, not text.
+- **No internet permission.** Keystrokes go straight over Bluetooth to the paired device.
+
+The app's name is Tokdak (톡닥); the code and repository are called PhoneKey.
+
+> **Mouse features are experimental.** The trackpad and the gyroscope air mouse also work over the same Bluetooth HID connection, but they are still being tuned and may feel rough or behave differently between receivers. The keyboard is the main, stable feature.
 
 ## Screens
 
-- **Portrait**: a trackpad on top (tap to click, two-finger tap to right-click, two-finger scroll, long-press to drag), and below it a row of Esc, Tab, Ctrl, Alt, Win, Ins, Del, Home, End, PgUp, PgDn, arrow and F1–F12 keys, plus a keyboard with the Gboard layout (optional number row).
-- **Landscape**: split full keyboard, split phone keyboard, full keyboard or phone keyboard. Along the camera edge: settings (with connection status), keyboard switch, Fn (F keys, editing keys and a number pad, like the right side of a PC keyboard) and a 🖱 switch (the whole keyboard acts as a trackpad while held; slide up to lock). A three-finger sideways swipe moves the trackpad right → centre → off.
-- **Mouse**: an air mouse driven by the gyroscope; hold the phone and turn your wrist. Left click, scroll wheel and right click at the top, a palm rest at the bottom.
+- **Portrait**: an experimental trackpad on top (tap to click, two-finger tap to right-click, two-finger scroll, long-press to drag), and below it a row of Esc, Tab, Ctrl, Alt, Win, Ins, Del, Home, End, PgUp, PgDn, arrow and F1–F12 keys, plus a keyboard with the Gboard layout (optional number row).
+- **Landscape**: split full keyboard, split phone keyboard, full keyboard or phone keyboard. Along the camera edge: settings (with connection status), keyboard switch, Fn (F keys, editing keys and a number pad, like the right side of a PC keyboard) and a 🖱 switch (experimental: the whole keyboard acts as a trackpad while held; slide up to lock). A three-finger sideways swipe moves the trackpad right → centre → off.
+- **Mouse (experimental)**: an air mouse driven by the gyroscope; hold the phone and turn your wrist. Left click, scroll wheel and right click at the top, a palm rest at the bottom.
 - **Everywhere**: hold the space bar and slide to move the cursor. Modifier keys work either held down with another key or tapped once to apply to the next key. Windows/Android and Mac layouts. Four skins (default, dark, mechanical, gaming RGB), key sounds and haptics.
 
 ## Layout
