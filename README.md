@@ -1,3 +1,5 @@
+**English** | [한국어](README.ko.md)
+
 # PhoneKey (Tokdak / 톡닥)
 
 Turn a spare smartphone into a **real Bluetooth keyboard with Korean (Hangul) typing** — no receiver app, no dongle, no driver.
