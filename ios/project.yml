@@ -1,0 +1,40 @@
+# Generate PhoneKey.xcodeproj with XcodeGen (brew install xcodegen), then open it in Xcode:
+#   cd ios && xcodegen && open PhoneKey.xcodeproj
+# Set your team under Signing & Capabilities before running on an iPhone.
+name: PhoneKey
+options:
+  bundleIdPrefix: com.phonekey
+  deploymentTarget:
+    iOS: "15.0"
+packages:
+  PhoneKeyKit:
+    path: PhoneKeyKit
+targets:
+  PhoneKey:
+    type: application
+    platform: iOS
+    sources: [PhoneKey]
+    dependencies:
+      - package: PhoneKeyKit
+        product: HangulCore
+      - package: PhoneKeyKit
+        product: PhoneKeyHID
+    info:
+      path: PhoneKey/Info.plist
+      properties:
+        CFBundleDisplayName: 톡닥
+        NSBluetoothAlwaysUsageDescription: 다른 기기가 이 iPhone을 블루투스 키보드와 트랙패드로 쓸 수 있게 합니다.
+        UIBackgroundModes: [bluetooth-peripheral]
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.phonekey.app
+        CODE_SIGN_STYLE: Automatic
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

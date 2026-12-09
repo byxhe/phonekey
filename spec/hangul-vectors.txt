@@ -1,0 +1,46 @@
+# Shared Hangul → key tape vectors for the Android and iOS cores.
+#
+# Format: <start mode> | <text> | <expected keys>
+#   start mode: K = receiver starts in Korean, E = English
+#   text: "\n" means Enter
+#   keys: US-layout characters; ␣ space, ↵ Enter, ⇄ 한/영, ⌫ Backspace
+#
+# "⇄⇄" (toggle out and back) ends a composition without typing anything, used where the
+# receiver would otherwise merge two characters (안 + ㅈ → 앉).
+
+K | 가 | rk
+K | 한 | gks
+K | 한글 | gksrmf
+K | 안녕하세요 | dkssudgktpdy
+K | 대한민국 | eogksalsrnr
+K | 갤럭시 | roffjrtl
+K | 블루투스 | qmffnxntm
+K | 키보드 | zlqhem
+K | 과 | rhk
+K | 왜 | dho
+K | 워 | dnj
+K | 의 | dml
+K | 값 | rkqt
+K | 읽다 | dlfrek
+K | 없다 | djqtek
+K | 앉다 | dkswek
+K | 하나 | gksk
+K | 읽어 | dlfrdj
+K | 닭이 | ekfrdl
+K | 뷁 | qnpfr
+K | 쌍 | Tkd
+K | 감사합니다 | rkatkgkqslek
+K | ㅋㅋㅋ | zzz
+K | ㅠㅠ | bb
+K | ㄱㅅ | r⇄⇄t
+K | 고ㅏ | rh⇄⇄k
+K | 안ㅈ | dks⇄⇄w
+K | 1234 | 1234
+K | 안녕, world! | dkssud,␣⇄world!
+K | Galaxy 갤럭시 | ⇄Galaxy␣⇄roffjrtl
+K | S24 울트라 | ⇄S24␣⇄dnfxmfk
+K | 줄\n바꿈 | wnf↵qkRna
+E | hello | hello
+E | Hi 안녕 | Hi␣⇄dkssud
+E | 안녕 | ⇄dkssud
+E | a😀b | ab
